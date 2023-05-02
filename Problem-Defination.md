@@ -41,7 +41,7 @@ Step 1:Prepare a list of design objectives
 |03|Machine is for personal use|
 |04|Machine should have LCD and LED display|
 ### Problem definition version 1.1:-
-Design a semi-automatic machine which is portabl which for personal Use. It should be accurately able to perform the work with more efficiency.
+Design a semi-automatic door lock system which will be used for personal Use. It should accurately perform the work with full efficiency and safety.
 ## 1.4 Identify constraints
 Step 1:Prepare a list of design constraints.
 
@@ -55,7 +55,7 @@ Step 1:Prepare a list of design constraints.
 |05|Machine should lock the door automatically after 1 minute|
 |06|Passcode of the machine should be be of 4 digit|
 ## Problem definition version 1.2:-
-Design a semi-automatic machine which is portable, which is for personal use. It should be accurately able to perform the work with more efficiency. Weight of machine should between 2-4 kg,size of machine should not exceed 12cm*12cm*12 cm, budget to build should be less than 5000 Rs and machine should be able to lock the door after 1 min of unlock.
+Design a semi-automatic door lock machine which is used for personal use. It should be accurately able to perform the work with full efficiency. Weight of machine should between 2-4 kg,size of machine should not exceed 12cm*12cm*12 cm, budget to build should be less than 5000 Rs and machine should be able to lock the door after 1 min of unlock.
 ## 1.5 Establish Functions
 Step 1:Prepare a list of design functions
     
@@ -65,4 +65,4 @@ Step 1:Prepare a list of design functions
 |01|Machine should notify correct and incorrect Passcode|
 |02|Machine Should notify if their are visitors|
 ### ## Problem definition version 1.3:-
-Design a semi-automatic machine which is portable, which is for personal use. It should be accurately able to perform the work with more efficiency. Weight of machine should between 2-4 kg,size of machine should not exceed 12cm*12cm*12 cm, budget to build should be less than 5000 Rs and machine should be able to lock the door after 1 min of unlock.machine should notify correct and incorrect passcode and also be able to notify if their are visitors.
+Design a semi-automatic machine  which is used for personal use. It should be accurately able to perform the work with full efficiency. Weight of machine should between 2-4 kg,size of machine should not exceed 12cm*12cm*12 cm, budget to build should be less than 5000 Rs and machine should be able to lock the door after 1 min of unlock. machine should notify correct and incorrect passcode and also be able to notify if their are visitors.
