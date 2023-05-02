@@ -7,4 +7,4 @@
 |5.|led lights|to indicate opening and closing of door|https://www.youtube.com/watch?v=cqeVKj2iDFQ|
 |6.|DC adapter|to provide backup power supply||
 |7.|wires|for connections||
-|8.|app|to notify the owner about all the activities || 
+|8.|App|to notify the owner about all the activities || 
