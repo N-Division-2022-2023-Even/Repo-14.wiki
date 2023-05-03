@@ -20,3 +20,20 @@
 |17||duable in nature and highy secure |
 ## 4.2 Function Tree
 ![Screenshot (2)](https://user-images.githubusercontent.com/130562601/235937020-a84de0eb-b99e-47c9-b059-f023a5c657c4.png)
+## 4.3 Morphological Chart
+|Sr.no| Subfunction | Mean 1 | Mean 2 | Mean 3 | Mean 4|
+|------|------|------|-------|-------|--------|
+|1|Mode Of Authentication|
+![image](https://user-images.githubusercontent.com/130562601/235940496-50bec6b6-50a6-4a73-8edf-7ca48aa3f630.png)
+|
+![image](https://user-images.githubusercontent.com/130562601/235940717-f63d7c95-5884-4a07-bc64-33f8504a3106.png)
+|
+![image](https://user-images.githubusercontent.com/130562601/235941509-4daacac0-6d95-407c-87c4-dbeddd411671.png)
+|
+![image](https://user-images.githubusercontent.com/130562601/235941054-d1155b1b-4e9b-4ca9-9427-a2c3d2ac458f.png)
+|
+|2|Indication for opening and closing|||||
+|3|Sensor feedfack|||||
+|4|Motor Mechanism|||||
+|5|Means to notify the owner|||||
+|6|Micro controller|||||
