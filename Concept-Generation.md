@@ -25,7 +25,11 @@
 |------|------|------|-------|-------|--------|
 |1|Mode Of Authentication|![image](https://user-images.githubusercontent.com/130562601/235940496-50bec6b6-50a6-4a73-8edf-7ca48aa3f630.png)|![image](https://user-images.githubusercontent.com/130562601/235940717-f63d7c95-5884-4a07-bc64-33f8504a3106.png)|![image](https://user-images.githubusercontent.com/130562601/235941509-4daacac0-6d95-407c-87c4-dbeddd411671.png)|![image](https://user-images.githubusercontent.com/130562601/235941054-d1155b1b-4e9b-4ca9-9427-a2c3d2ac458f.png)|
 |2|Indication for opening and closing|![image](https://user-images.githubusercontent.com/130562601/235946943-714155bc-4ee5-4b1c-834f-a63f562ab83d.png)|![image](https://user-images.githubusercontent.com/130562601/235947165-9b3e85e8-c94c-46fe-82a4-82cb439bfba0.png)|![image](https://user-images.githubusercontent.com/130562601/235947395-f05850af-ccbb-45b8-8e38-f3280586f625.png)|![image](https://user-images.githubusercontent.com/130562601/235947620-b32c82cb-f00d-47bc-8fad-9f436c38f6a0.png)|
-|3|Sensor feedfack|||||
+|3|Sensor feedback|||||
 |4|Motor Mechanism|||||
 |5|Means to notify the owner|||||
 |6|Micro controller|||||
+|7|Locking Mechanism|||||
+|8|Power Supply|||||
+|9|Power Distribution|||||
+|10|Type of Display||||| 
