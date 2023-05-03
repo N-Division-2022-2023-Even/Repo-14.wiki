@@ -18,3 +18,5 @@
 |15||allow 3 attempts before notifying the users about the intruder|
 |16||notifying the owner about all the acivities .|
 |17||duable in nature and highy secure |
+## 4.2 Function Tree
+![Screenshot (2)](https://user-images.githubusercontent.com/130562601/235937020-a84de0eb-b99e-47c9-b059-f023a5c657c4.png)
